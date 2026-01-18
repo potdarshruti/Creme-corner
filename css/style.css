@@ -1,0 +1,660 @@
+/* Custom Color Variables */
+:root {
+    --primary-pink: #fb739c;
+    --dark-rose: #ff4d6d;
+    --light-blush: #ffc0d9;
+    --white: #ffffff;
+    --dark-text: #333333;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-text);
+    background-color: #fffafb;
+    line-height: 1.6;
+}
+
+h1, h2, h3,h4, h5,h6 .navbar-brand, .slider-title, .abouthead {
+    font-weight: 500;
+    font-family: 'Dancing Script', cursive;
+
+}
+
+/* Header & Navigation */
+.navhead {
+    background: var(--white);
+    box-shadow: var(--shadow);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    height: 60px;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.nav-link {
+    color: var(--dark-text) !important;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-pink) !important;
+}
+
+.login-btn {
+    background: var(--dark-rose);
+    border: none;
+    border-radius: 25px;
+    padding: 5px 20px;
+    margin-left: 10px;
+    transition: background 0.3s;
+}
+
+.login-btn a {
+    color: white !important;
+    text-decoration: none;
+}
+
+.login-btn:hover {
+    background: var(--primary-pink);
+}
+
+/* ==================== MAIN SLIDER ==================== */
+.slider-img {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Slider Text Container - Perfectly Centered */
+.slider-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    flex-direction: column;
+}
+
+#slide {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.textside {
+    text-align: center;
+    color: #fff;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    padding: 0 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Slider Title - Main Header */
+.slider-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 72px;
+    font-weight: 700;
+    margin: 0 0 25px 0;
+    color: #fff;
+    text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.6),
+                 -1px -1px 4px rgba(255, 255, 255, 0.2);
+    letter-spacing: 2px;
+    line-height: 1.1;
+}
+
+/* Slider Subtitle - Sub Header */
+.slider-sub {
+    font-size: 26px;
+    font-weight: 500;
+    color: #fff;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5),
+                 -1px -1px 3px rgba(255, 255, 255, 0.15);
+    letter-spacing: 1px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Slider H6 Text */
+.slider-text h6 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+
+
+
+
+
+/* About Section */
+.container-2 {
+    padding: 80px 10%;
+}
+
+.aboutimg {
+    width: 100%;
+    border-radius: 50% 50% 0 0;
+    border: 8px solid var(--light-blush);
+}
+
+.abouthead {
+    color: var(--dark-rose);
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.Readmore {
+    background-color: var(--primary-pink);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.Readmore:hover {
+    background-color: var(--dark-rose);
+    box-shadow: var(--shadow);
+}
+
+/* Product Cards */
+.product-details {
+    background-color: var(--light-blush);
+    padding: 60px 0;
+}
+
+.section-head {
+    margin-bottom: 50px;
+    color: var(--dark-rose);
+    font-size: 3rem;
+}
+
+.product-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+    box-shadow: var(--shadow);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.price {
+    display: block;
+    font-size: 1.25rem;
+    color: var(--dark-rose);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.buy-now {
+    background: var(--primary-pink);
+    color: white;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.buy-now:hover {
+    background: var(--dark-rose);
+}
+
+/* Forms (Contact & Add Service) */
+.service-form {
+    background: white;
+    padding: 40px 40px 20px 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    max-width: 600px;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid var(--light-blush);
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.form-control:focus {
+    border-color: var(--primary-pink);
+    box-shadow: 0 0 5px var(--light-blush);
+}
+
+.send-btn {
+    background: var(--dark-rose);
+    color: white;
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Footer */
+.footer {
+    background: #333;
+    color: white;
+    padding: 60px 0 20px;
+    margin-top: 50px;
+}
+
+.opening-hours {
+    list-style: none;
+    padding: 0;
+}
+
+.opening-hours li {
+    padding: 5px 0;
+    border-bottom: 1px solid #444;
+}
+
+.map-iframe {
+    border-radius: 15px;
+    height: 250px !important;
+    width: 100% !important;
+}
+
+/* Social Links */
+.social-links a {
+    color: var(--light-blush);
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: var(--primary-pink);
+}
+
+/* Service List Table Styling */
+.service-list-container {
+    padding: 40px 0;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    margin-top: 30px;
+}
+
+.table {
+    border-collapse: separate;
+    border-spacing: 0 15px; /* Adds space between rows */
+    background: transparent;
+}
+
+.table thead th {
+    background-color: #fb739c;
+
+    color: white;
+    border: none;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* Row "Card" Look */
+.table tbody tr {
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Soft shadow like address box */
+    transition: transform 0.2s ease;
+}
+
+.table tbody tr:hover {
+    transform: scale(1.01);
+    background-color: #fffafb;
+}
+
+.table td {
+    padding: 20px;
+    vertical-align: middle !important;
+    border: none; /* Removed all internal borders */
+}
+
+/* Image Thumbnail */
+.table img {
+    border-radius: 12px;
+    border: 3px solid #ffc0d9;
+    object-fit: cover;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Action Buttons (Edit/Delete) */
+.btn-warning {
+    background-color: #fb739c;
+    border: none;
+    color: white !important;
+    border-radius: 20px;
+    padding: 6px 20px;
+    font-weight: 600;
+}
+
+.btn-warning:hover {
+    background-color: #ff4d6d;
+}
+
+.btn-danger {
+    background-color: transparent;
+    border: 2px solid #ff4d6d;
+    color: #ff4d6d !important;
+    border-radius: 20px;
+    padding: 6px 20px;
+    font-weight: 600;
+}
+
+.btn-danger:hover {
+    background-color: #ff4d6d;
+    color: white !important;
+}
+
+/* Add Service Button (Top Right) */
+.btn-primary.mb-3 {
+    background: linear-gradient(45deg, #fb739c, #ff4d6d);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(255, 77, 109, 0.3);
+}
+
+/* Price column style */
+.table td:nth-child(4) {
+    font-weight: 700;
+    color: #ff4d6d;
+}
+/* Image Thumbnails in List */
+.service-img-thumb {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid var(--light-blush);
+}
+
+/* Action Buttons (Edit/Delete) */
+.btn-action {
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none !important;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-edit {
+    background-color: var(--primary-pink);
+    color: white !important;
+    border: 1px solid var(--primary-pink);
+}
+
+.btn-edit:hover {
+    background-color: transparent;
+    color: var(--primary-pink) !important;
+}
+
+.btn-delete {
+    background-color: #fff;
+    color: var(--dark-rose) !important;
+    border: 1px solid var(--dark-rose);
+    margin-left: 5px;
+}
+
+.btn-delete:hover {
+    background-color: var(--dark-rose);
+    color: white !important;
+}
+
+/* Add Service Header Section */
+.service-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.service-header h2 {
+    color: var(--dark-rose);
+    margin: 0;
+}
+
+.add-new-btn {
+    background-color: var(--dark-rose);
+    color: white !important;
+    padding: 10px 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none !important;
+    box-shadow: 0 4px 10px rgba(255, 77, 109, 0.3);
+    gap: 10px;
+}
+
+/* Price Tag Style in List */
+.price-badge {
+    background-color: var(--light-blush);
+    color: var(--dark-rose);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-weight: 700;
+}
+
+/* Status Messages */
+#service-status {
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Address Column Styling */
+.address-col {
+    background-color: #fffafb;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.address-col h5 {
+    color: var(--dark-rose);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.address-col p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.address-col strong {
+    color: var(--primary-pink);
+}
+
+/* Social Links in Contact Section */
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    background: var(--light-blush);
+    color: var(--dark-rose) !important;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background: var(--dark-rose);
+    color: white !important;
+    transform: translateY(-3px);
+}
+
+/* Contact Form Styling (Inside index.php via contact.php) */
+
+.contact h4 {
+    color: var(--dark-rose);
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* Send Button */
+.send-btn {
+    background: var(--primary-pink);
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.send-btn:hover {
+    background: var(--dark-rose);
+    box-shadow: var(--shadow);
+}
+
+/* Textarea Specific Height */
+.form-control.message {
+    resize: none;
+    min-height: 100px;
+}
+/* Footer Main Styles */
+.footer {
+    background-color: #333; /* Dark background for contrast */
+    color: #ffffff;
+    padding: 60px 0 20px;
+    margin-top: 50px;
+    position: relative;
+}
+
+/* Add a soft pink top border for branding */
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--primary-pink), var(--dark-rose));
+}
+
+.footer h4 {
+    font-family: 'Dancing Script', cursive;
+    color: var(--light-blush);
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+}
+
+/* Opening Hours List */
+.opening-hours {
+    list-style: none;
+    padding: 0;
+}
+
+.opening-hours li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.opening-hours li:last-child {
+    border-bottom: none;
+}
+
+/* Map & Address Styling */
+.map-col {
+    width: 100%;
+}
+
+.iframe-wrap {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid var(--primary-pink);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.map-iframe {
+    width: 100%;
+    height: 200px;
+    display: block;
+}
+
+/* Copyright Section */
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--light-blush);
+}
